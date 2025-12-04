@@ -1,0 +1,409 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|c:\\users\\rulev\\source\\repos\\efcore13\\prakt13_trpo\\efcoreproject_trpo\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|solutionrelative:efcoreproject_trpo\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|c:\\users\\rulev\\source\\repos\\efcore13\\prakt13_trpo\\efcoreproject_trpo\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|solutionrelative:efcoreproject_trpo\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|c:\\users\\rulev\\source\\repos\\efcore13\\prakt13_trpo\\efcoreproject_trpo\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|solutionrelative:efcoreproject_trpo\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|c:\\users\\rulev\\source\\repos\\efcore13\\prakt13_trpo\\efcoreproject_trpo\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|solutionrelative:efcoreproject_trpo\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rulev\\AppData\\Local\\Temp\\.vsdbgsrc\\94e1ca33c1bd5814a477ad930d9e005b10878e93151475e7b5ee0d82f0a33595\\ItemCollection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|c:\\users\\rulev\\source\\repos\\efcore13\\prakt13_trpo\\efcoreproject_trpo\\sticonverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|solutionrelative:efcoreproject_trpo\\sticonverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|c:\\users\\rulev\\source\\repos\\efcore13\\prakt13_trpo\\efcoreproject_trpo\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|solutionrelative:efcoreproject_trpo\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|c:\\users\\rulev\\source\\repos\\efcore13\\prakt13_trpo\\efcoreproject_trpo\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|solutionrelative:efcoreproject_trpo\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|c:\\users\\rulev\\source\\repos\\efcore13\\prakt13_trpo\\efcoreproject_trpo\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|solutionrelative:efcoreproject_trpo\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|c:\\users\\rulev\\source\\repos\\efcore13\\prakt13_trpo\\efcoreproject_trpo\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|solutionrelative:efcoreproject_trpo\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|c:\\users\\rulev\\source\\repos\\efcore13\\prakt13_trpo\\efcoreproject_trpo\\pages\\userformpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|solutionrelative:efcoreproject_trpo\\pages\\userformpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|c:\\users\\rulev\\source\\repos\\efcore13\\prakt13_trpo\\efcoreproject_trpo\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|solutionrelative:efcoreproject_trpo\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|c:\\users\\rulev\\source\\repos\\efcore13\\prakt13_trpo\\efcoreproject_trpo\\basedbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|solutionrelative:efcoreproject_trpo\\basedbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|c:\\users\\rulev\\source\\repos\\efcore13\\prakt13_trpo\\efcoreproject_trpo\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|solutionrelative:efcoreproject_trpo\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|c:\\users\\rulev\\source\\repos\\efcore13\\prakt13_trpo\\efcoreproject_trpo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|solutionrelative:efcoreproject_trpo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|c:\\users\\rulev\\source\\repos\\efcore13\\prakt13_trpo\\efcoreproject_trpo\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|solutionrelative:efcoreproject_trpo\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|c:\\users\\rulev\\source\\repos\\efcore13\\prakt13_trpo\\efcoreproject_trpo\\pages\\userformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|solutionrelative:efcoreproject_trpo\\pages\\userformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rulev\\AppData\\Local\\Temp\\.vsdbgsrc\\46e2cda6eb26e275cd5b9ff6a3f2f63be23a1ade9aa0e2dec3341114782abaf1\\PixelFormat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|c:\\users\\rulev\\source\\repos\\efcore13\\prakt13_trpo\\efcoreproject_trpo\\migrations\\20251201172941_addconnections.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|solutionrelative:efcoreproject_trpo\\migrations\\20251201172941_addconnections.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|c:\\users\\rulev\\source\\repos\\efcore13\\prakt13_trpo\\efcoreproject_trpo\\migrations\\20251201173051_defaultroleentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|solutionrelative:efcoreproject_trpo\\migrations\\20251201173051_defaultroleentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|c:\\users\\rulev\\source\\repos\\efcore13\\prakt13_trpo\\efcoreproject_trpo\\migrations\\20251201170047_updateuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|solutionrelative:efcoreproject_trpo\\migrations\\20251201170047_updateuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|c:\\users\\rulev\\source\\repos\\efcore13\\prakt13_trpo\\efcoreproject_trpo\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|solutionrelative:efcoreproject_trpo\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|c:\\users\\rulev\\source\\repos\\efcore13\\prakt13_trpo\\efcoreproject_trpo\\migrations\\20251202045046_fix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54EF346A-BD71-4DA9-AAAD-86DAEC5124CF}|EFCoreProject_TRPO\\EFCoreProject_TRPO.csproj|solutionrelative:efcoreproject_trpo\\migrations\\20251202045046_fix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:254354193:0:{71f361cc-493f-47c0-923f-f2570b6f8618}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\Pages\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "EFCoreProject_TRPO\\Pages\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\Pages\\MainPage.xaml.cs",
+              "RelativeToolTip": "EFCoreProject_TRPO\\Pages\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAHcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T03:49:33.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsersService.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\UsersService.cs",
+              "RelativeDocumentMoniker": "EFCoreProject_TRPO\\UsersService.cs",
+              "ToolTip": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\UsersService.cs",
+              "RelativeToolTip": "EFCoreProject_TRPO\\UsersService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAqwDQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:27:40.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\RoleService.cs",
+              "RelativeDocumentMoniker": "EFCoreProject_TRPO\\RoleService.cs",
+              "ToolTip": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\RoleService.cs",
+              "RelativeToolTip": "EFCoreProject_TRPO\\RoleService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA5wAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:29:49.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\User.cs",
+              "RelativeDocumentMoniker": "EFCoreProject_TRPO\\User.cs",
+              "ToolTip": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\User.cs",
+              "RelativeToolTip": "EFCoreProject_TRPO\\User.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAcwDUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:27:44.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ObservableObject.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\ObservableObject.cs",
+              "RelativeDocumentMoniker": "EFCoreProject_TRPO\\ObservableObject.cs",
+              "ToolTip": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\ObservableObject.cs",
+              "RelativeToolTip": "EFCoreProject_TRPO\\ObservableObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:29:51.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\App.xaml",
+              "RelativeDocumentMoniker": "EFCoreProject_TRPO\\App.xaml",
+              "ToolTip": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\App.xaml",
+              "RelativeToolTip": "EFCoreProject_TRPO\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-01T17:29:44.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "STIConverter.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\STIConverter.cs",
+              "RelativeDocumentMoniker": "EFCoreProject_TRPO\\STIConverter.cs",
+              "ToolTip": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\STIConverter.cs",
+              "RelativeToolTip": "EFCoreProject_TRPO\\STIConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T15:38:34.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\Pages\\MainPage.xaml",
+              "RelativeDocumentMoniker": "EFCoreProject_TRPO\\Pages\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\Pages\\MainPage.xaml",
+              "RelativeToolTip": "EFCoreProject_TRPO\\Pages\\MainPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-02T03:42:06.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ItemCollection.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\AppData\\Local\\Temp\\.vsdbgsrc\\94e1ca33c1bd5814a477ad930d9e005b10878e93151475e7b5ee0d82f0a33595\\ItemCollection.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\94e1ca33c1bd5814a477ad930d9e005b10878e93151475e7b5ee0d82f0a33595\\ItemCollection.cs",
+              "ToolTip": "C:\\Users\\rulev\\AppData\\Local\\Temp\\.vsdbgsrc\\94e1ca33c1bd5814a477ad930d9e005b10878e93151475e7b5ee0d82f0a33595\\ItemCollection.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\94e1ca33c1bd5814a477ad930d9e005b10878e93151475e7b5ee0d82f0a33595\\ItemCollection.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "ViewState": "AgIAAKUGAAAAAAAAAAAUwLYGAAADAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T03:36:39.984Z",
+              "EditorCaption": " [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserFormPage.xaml",
+              "DocumentMoniker": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\Pages\\UserFormPage.xaml",
+              "RelativeDocumentMoniker": "EFCoreProject_TRPO\\Pages\\UserFormPage.xaml",
+              "ToolTip": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\Pages\\UserFormPage.xaml",
+              "RelativeToolTip": "EFCoreProject_TRPO\\Pages\\UserFormPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-02T03:49:55.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "EFCoreProject_TRPO\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\MainWindow.xaml",
+              "RelativeToolTip": "EFCoreProject_TRPO\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-02T04:09:46.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20251202045046_Fix.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\Migrations\\20251202045046_Fix.cs",
+              "RelativeDocumentMoniker": "EFCoreProject_TRPO\\Migrations\\20251202045046_Fix.cs",
+              "ToolTip": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\Migrations\\20251202045046_Fix.cs",
+              "RelativeToolTip": "EFCoreProject_TRPO\\Migrations\\20251202045046_Fix.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T04:50:46.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\App.xaml.cs",
+              "RelativeDocumentMoniker": "EFCoreProject_TRPO\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\App.xaml.cs",
+              "RelativeToolTip": "EFCoreProject_TRPO\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T15:41:05.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserProfile.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\UserProfile.cs",
+              "RelativeDocumentMoniker": "EFCoreProject_TRPO\\UserProfile.cs",
+              "ToolTip": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\UserProfile.cs",
+              "RelativeToolTip": "EFCoreProject_TRPO\\UserProfile.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:28:02.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\Role.cs",
+              "RelativeDocumentMoniker": "EFCoreProject_TRPO\\Role.cs",
+              "ToolTip": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\Role.cs",
+              "RelativeToolTip": "EFCoreProject_TRPO\\Role.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAIAwwCMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:28:25.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserFormPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\Pages\\UserFormPage.xaml.cs",
+              "RelativeDocumentMoniker": "EFCoreProject_TRPO\\Pages\\UserFormPage.xaml.cs",
+              "ToolTip": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\Pages\\UserFormPage.xaml.cs",
+              "RelativeToolTip": "EFCoreProject_TRPO\\Pages\\UserFormPage.xaml.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAQwIgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T03:49:39.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BaseDbService.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\BaseDbService.cs",
+              "RelativeDocumentMoniker": "EFCoreProject_TRPO\\BaseDbService.cs",
+              "ToolTip": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\BaseDbService.cs",
+              "RelativeToolTip": "EFCoreProject_TRPO\\BaseDbService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:28:44.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "EFCoreProject_TRPO\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\AppDbContext.cs",
+              "RelativeToolTip": "EFCoreProject_TRPO\\AppDbContext.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAIwCMAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:28:47.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PixelFormat.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\AppData\\Local\\Temp\\.vsdbgsrc\\46e2cda6eb26e275cd5b9ff6a3f2f63be23a1ade9aa0e2dec3341114782abaf1\\PixelFormat.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\46e2cda6eb26e275cd5b9ff6a3f2f63be23a1ade9aa0e2dec3341114782abaf1\\PixelFormat.cs",
+              "ToolTip": "C:\\Users\\rulev\\AppData\\Local\\Temp\\.vsdbgsrc\\46e2cda6eb26e275cd5b9ff6a3f2f63be23a1ade9aa0e2dec3341114782abaf1\\PixelFormat.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\46e2cda6eb26e275cd5b9ff6a3f2f63be23a1ade9aa0e2dec3341114782abaf1\\PixelFormat.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "ViewState": "AgIAABcBAAAAAAAAAAAUwCgBAAAEAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T04:05:28.285Z",
+              "EditorCaption": " [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20251201172941_AddConnections.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\Migrations\\20251201172941_AddConnections.cs",
+              "RelativeDocumentMoniker": "EFCoreProject_TRPO\\Migrations\\20251201172941_AddConnections.cs",
+              "ToolTip": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\Migrations\\20251201172941_AddConnections.cs",
+              "RelativeToolTip": "EFCoreProject_TRPO\\Migrations\\20251201172941_AddConnections.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:29:41.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20251201173051_DefaultRoleEntities.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\Migrations\\20251201173051_DefaultRoleEntities.cs",
+              "RelativeDocumentMoniker": "EFCoreProject_TRPO\\Migrations\\20251201173051_DefaultRoleEntities.cs",
+              "ToolTip": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\Migrations\\20251201173051_DefaultRoleEntities.cs",
+              "RelativeToolTip": "EFCoreProject_TRPO\\Migrations\\20251201173051_DefaultRoleEntities.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:30:51.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20251201170047_UpdateUser.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\Migrations\\20251201170047_UpdateUser.cs",
+              "RelativeDocumentMoniker": "EFCoreProject_TRPO\\Migrations\\20251201170047_UpdateUser.cs",
+              "ToolTip": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\Migrations\\20251201170047_UpdateUser.cs",
+              "RelativeToolTip": "EFCoreProject_TRPO\\Migrations\\20251201170047_UpdateUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T03:35:03.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "EFCoreProject_TRPO\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\rulev\\source\\repos\\EFCore13\\prakt13_TRPO\\EFCoreProject_TRPO\\AssemblyInfo.cs",
+              "RelativeToolTip": "EFCoreProject_TRPO\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:28:45.645Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
