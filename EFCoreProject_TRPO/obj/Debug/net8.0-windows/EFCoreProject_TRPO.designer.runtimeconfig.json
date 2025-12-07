@@ -12,13 +12,13 @@
       }
     ],
     "additionalProbingPaths": [
-      "C:\\Users\\st310-04\\.dotnet\\store\\|arch|\\|tfm|",
-      "C:\\Users\\st310-04\\.nuget\\packages",
-      "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      "C:\\Users\\ytfre\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\ytfre\\.nuget\\packages"
     ],
     "configProperties": {
       "System.Reflection.NullabilityInfoContext.IsSupported": true,
       "System.Runtime.Serialization.EnableUnsafeBinaryFormatterSerialization": true,
+      "CSWINRT_USE_WINDOWS_UI_XAML_PROJECTIONS": false,
       "Microsoft.NETCore.DotNetHostPolicy.SetAppPaths": true
     }
   }

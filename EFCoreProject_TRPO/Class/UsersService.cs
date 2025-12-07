@@ -84,15 +84,78 @@ namespace EFCoreProject_TRPO.Class
 
         public void Remove(User user)
         {
-            _db.Remove(user);
+            // ВАЖНО: Загружаем пользователя с профилем из базы данных
+            var userFromDb = _db.Users
+                .Include(u => u.Profile)
+                .FirstOrDefault(u => u.Id == user.Id);
+
+            if (userFromDb == null) return;
+
+            // Если есть профиль - удаляем его
+            if (userFromDb.Profile != null)
+            {
+                _db.UserProfiles.Remove(userFromDb.Profile);
+            }
+
+            // Удаляем пользователя
+            _db.Users.Remove(userFromDb);
+
+            // Сохраняем изменения
             if (Commit() > 0)
-                if (Users.Contains(user))
-                    Users.Remove(user);
+            {
+                // Удаляем из локальной коллекции
+                var userToRemove = Users.FirstOrDefault(u => u.Id == user.Id);
+                if (userToRemove != null)
+                {
+                    Users.Remove(userToRemove);
+                }
+            }
         }
 
         public void Update(User user)
         {
-            Commit();
+            // Обновляем пользователя в базе данных
+            var existingUser = _db.Users
+                .Include(u => u.Profile)
+                .FirstOrDefault(u => u.Id == user.Id);
+
+            if (existingUser != null)
+            {
+                // Обновляем основные свойства
+                existingUser.Login = user.Login;
+                existingUser.Name = user.Name;
+                existingUser.Email = user.Email;
+                existingUser.Password = user.Password;
+                existingUser.RoleId = user.RoleId;
+
+                // Обновляем профиль если он существует
+                if (existingUser.Profile != null && user.Profile != null)
+                {
+                    existingUser.Profile.AvatarUrl = user.Profile.AvatarUrl;
+                    existingUser.Profile.Bio = user.Profile.Bio;
+                    existingUser.Profile.Phone = user.Profile.Phone;
+                }
+                else if (user.Profile != null)
+                {
+                    // Если профиля не было, создаем новый
+                    existingUser.Profile = new UserProfile
+                    {
+                        AvatarUrl = user.Profile.AvatarUrl,
+                        Bio = user.Profile.Bio,
+                        Phone = user.Profile.Phone
+                    };
+                }
+
+                Commit();
+
+                // Обновляем в локальной коллекции
+                var index = Users.IndexOf(Users.FirstOrDefault(u => u.Id == user.Id));
+                if (index >= 0)
+                {
+                    _db.Entry(existingUser).Reference(u => u.Role).Load();
+                    Users[index] = existingUser;
+                }
+            }
         }
     }
 }

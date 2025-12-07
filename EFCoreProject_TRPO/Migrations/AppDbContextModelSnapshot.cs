@@ -22,7 +22,7 @@ namespace EFCoreProject_TRPO.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
-            modelBuilder.Entity("EFCoreProject_TRPO.Role", b =>
+            modelBuilder.Entity("EFCoreProject_TRPO.Class.Role", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -56,7 +56,7 @@ namespace EFCoreProject_TRPO.Migrations
                         });
                 });
 
-            modelBuilder.Entity("EFCoreProject_TRPO.User", b =>
+            modelBuilder.Entity("EFCoreProject_TRPO.Class.User", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -95,7 +95,7 @@ namespace EFCoreProject_TRPO.Migrations
                     b.ToTable("Users");
                 });
 
-            modelBuilder.Entity("EFCoreProject_TRPO.UserProfile", b =>
+            modelBuilder.Entity("EFCoreProject_TRPO.Class.UserProfile", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -126,9 +126,9 @@ namespace EFCoreProject_TRPO.Migrations
                     b.ToTable("UserProfiles");
                 });
 
-            modelBuilder.Entity("EFCoreProject_TRPO.User", b =>
+            modelBuilder.Entity("EFCoreProject_TRPO.Class.User", b =>
                 {
-                    b.HasOne("EFCoreProject_TRPO.Role", "Role")
+                    b.HasOne("EFCoreProject_TRPO.Class.Role", "Role")
                         .WithMany("Users")
                         .HasForeignKey("RoleId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -137,21 +137,21 @@ namespace EFCoreProject_TRPO.Migrations
                     b.Navigation("Role");
                 });
 
-            modelBuilder.Entity("EFCoreProject_TRPO.UserProfile", b =>
+            modelBuilder.Entity("EFCoreProject_TRPO.Class.UserProfile", b =>
                 {
-                    b.HasOne("EFCoreProject_TRPO.User", "User")
+                    b.HasOne("EFCoreProject_TRPO.Class.User", "User")
                         .WithOne("Profile")
-                        .HasForeignKey("EFCoreProject_TRPO.UserProfile", "UserId");
+                        .HasForeignKey("EFCoreProject_TRPO.Class.UserProfile", "UserId");
 
                     b.Navigation("User");
                 });
 
-            modelBuilder.Entity("EFCoreProject_TRPO.Role", b =>
+            modelBuilder.Entity("EFCoreProject_TRPO.Class.Role", b =>
                 {
                     b.Navigation("Users");
                 });
 
-            modelBuilder.Entity("EFCoreProject_TRPO.User", b =>
+            modelBuilder.Entity("EFCoreProject_TRPO.Class.User", b =>
                 {
                     b.Navigation("Profile")
                         .IsRequired();

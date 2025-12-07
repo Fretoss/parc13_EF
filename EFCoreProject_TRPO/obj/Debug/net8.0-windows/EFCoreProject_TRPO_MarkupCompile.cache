@@ -4,16 +4,16 @@
 winexe
 C#
 .cs
-C:\Users\st310-04\Documents\VaLieV\prakt13_TRPO-main\EFCoreProject_TRPO\obj\Debug\net8.0-windows\
+D:\parc13_EF\EFCoreProject_TRPO\obj\Debug\net8.0-windows\
 EFCoreProject_TRPO
 none
 false
-TRACE;DEBUG;NET;NET8_0;NETCOREAPP
-C:\Users\st310-04\Documents\VaLieV\prakt13_TRPO-main\EFCoreProject_TRPO\App.xaml
+TRACE;DEBUG;NET;NET8_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+D:\parc13_EF\EFCoreProject_TRPO\App.xaml
 4-1665113414
 
-23-593113976
-231-1281979244
+231650029794
+231379339091
 MainWindow.xaml;Pages\MainPage.xaml;Pages\UserFormPage.xaml;Style\MDStyle.xaml;
 
 False

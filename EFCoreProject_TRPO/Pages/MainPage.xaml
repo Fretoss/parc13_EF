@@ -4,126 +4,170 @@
       xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
       xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
       xmlns:local="clr-namespace:EFCoreProject_TRPO.Pages"
-      xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
       mc:Ignorable="d" 
       d:DesignHeight="600" d:DesignWidth="900"
       Title="Главная страница"
-      Background="{StaticResource BackgroundBrush}">
+      Background="White">
 
-    <Grid Margin="20">
+    <Grid>
+        <!-- Панель управления сверху -->
         <Grid.RowDefinitions>
-            <RowDefinition Height="Auto"/>
             <RowDefinition Height="Auto"/>
             <RowDefinition Height="*"/>
         </Grid.RowDefinitions>
-        <Border Grid.Row="0" Style="{StaticResource MaterialCard}" Margin="0,0,0,20">
+
+        <Border Grid.Row="0" 
+                Background="#F5F5F5" 
+                BorderBrush="#DDDDDD" 
+                BorderThickness="0,0,0,1"
+                Padding="10">
             <Grid>
                 <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
                     <ColumnDefinition Width="*"/>
                     <ColumnDefinition Width="Auto"/>
                 </Grid.ColumnDefinitions>
 
-                <StackPanel Grid.Column="0">
-                    <TextBlock Text="Управление пользователями" Style="{StaticResource MaterialHeadline}"/>
-                    <TextBlock Text="Список пользователей" 
-                               Style="{StaticResource MaterialSubtitle}" Margin="0,8,0,0"/>
+                <StackPanel Grid.Column="0" Orientation="Vertical">
+                    <TextBlock Text="Пользователи" FontSize="16" FontWeight="Bold"/>
                 </StackPanel>
 
-                <StackPanel Grid.Column="1" Orientation="Horizontal">
-                    <Button Click="go_form" 
-                            Style="{StaticResource MaterialRaisedButton}" 
-                            Content="Добавить пользователя"/>
-                    <Button Click="remove" 
-                            Style="{StaticResource MaterialFlatButton}" 
-                            Content="Удалить" 
+                <StackPanel Grid.Column="1" HorizontalAlignment="Center" Orientation="Horizontal">
+                    <TextBlock Text="Роль:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+                    <ComboBox x:Name="cmbRoleFilter"
+                              Width="150"
+                              Height="25"
+                              ItemsSource="{Binding Roles}"
+                              DisplayMemberPath="Title"
+                              SelectedValuePath="Id"
+                              SelectedValue="{Binding SelectedRoleId, Mode=TwoWay}"/>
+                    <Button Click="ClearFilter" 
+                            Content="Сбросить"
+                            Width="100"
+                            Height="25"
                             Margin="10,0,0,0"/>
                 </StackPanel>
+
+                <StackPanel Grid.Column="2" Orientation="Horizontal">
+                    <Button Click="go_form" 
+                            Content="Добавить"
+                            Width="100"
+                            Height="25"/>
+                    <Button Click="remove" 
+                            Content="Удалить"
+                            Width="100"
+                            Height="25"
+                            Margin="5,0,0,0"/>
+                </StackPanel>
             </Grid>
         </Border>
 
-        <Border Grid.Row="1" Style="{StaticResource MaterialCard}" Margin="0,0,0,20">
-            <StackPanel Orientation="Horizontal">
-                <TextBlock Text="Поиск по роли:" 
-                           VerticalAlignment="Center" 
-                           Margin="0,0,10,0"
-                           Style="{StaticResource MaterialBody}"/>
-                <ComboBox x:Name="cmbRoleFilter"
-                          Width="200"
-                          ItemsSource="{Binding Roles}"
-                          DisplayMemberPath="Title"
-                          SelectedValuePath="Id"
-                          SelectedValue="{Binding SelectedRoleId, Mode=TwoWay}"
-                          materialDesign:HintAssist.Hint="Выберите роль"
-                          Style="{StaticResource MaterialDesignComboBox}">
-                </ComboBox>
-                <Button Click="ClearFilter" 
-                        Style="{StaticResource MaterialFlatButton}" 
-                        Content="Сбросить"
-                        Margin="10,0,0,0"/>
-            </StackPanel>
-        </Border>
+        <Border Grid.Row="1" Margin="10">
+            <ListView ItemsSource="{Binding FUsers}"
+                      MouseDoubleClick="Edit"
+                      SelectedItem="{Binding selectedUser}"
+                      BorderBrush="#CCCCCC"
+                      BorderThickness="1">
 
-        <Border Grid.Row="2" Style="{StaticResource MaterialCard}">
-            <Grid>
-                <Grid.RowDefinitions>
-                    <RowDefinition Height="Auto"/>
-                    <RowDefinition Height="*"/>
-                </Grid.RowDefinitions>
+                <ListView.View>
+                    <GridView>
+                        <GridViewColumn Width="120" Header="ЛОГИН">
+                            <GridViewColumn.CellTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding Login}" 
+                                               Margin="5,0"
+                                               VerticalAlignment="Center"
+                                               TextTrimming="CharacterEllipsis"/>
+                                </DataTemplate>
+                            </GridViewColumn.CellTemplate>
+                        </GridViewColumn>
 
-                <Border Grid.Row="0" BorderBrush="{StaticResource DividerBrush}" BorderThickness="0,0,0,1" Padding="0,0,0,12" Margin="0,0,0,12">
-                    <Grid>
-                        <Grid.ColumnDefinitions>
-                            <ColumnDefinition Width="2*"/>
-                            <ColumnDefinition Width="2*"/>
-                            <ColumnDefinition Width="3*"/>
-                            <ColumnDefinition Width="2*"/>
-                            <ColumnDefinition Width="2*"/>
-                            <ColumnDefinition Width="2*"/>
-                            <ColumnDefinition Width="1*"/>
-                        </Grid.ColumnDefinitions>
+                        <GridViewColumn Width="120" Header="ИМЯ">
+                            <GridViewColumn.CellTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding Name}" 
+                                               Margin="5,0"
+                                               VerticalAlignment="Center"
+                                               TextTrimming="CharacterEllipsis"/>
+                                </DataTemplate>
+                            </GridViewColumn.CellTemplate>
+                        </GridViewColumn>
 
-                        <TextBlock Grid.Column="0" Text="Логин" Style="{StaticResource MaterialSubtitle}" FontWeight="SemiBold"/>
-                        <TextBlock Grid.Column="1" Text="Имя" Style="{StaticResource MaterialSubtitle}" FontWeight="SemiBold"/>
-                        <TextBlock Grid.Column="2" Text="Email" Style="{StaticResource MaterialSubtitle}" FontWeight="SemiBold"/>
-                        <TextBlock Grid.Column="3" Text="Дата создания" Style="{StaticResource MaterialSubtitle}" FontWeight="SemiBold"/>
-                        <TextBlock Grid.Column="4" Text="Роль" Style="{StaticResource MaterialSubtitle}" FontWeight="SemiBold"/>
-                        <TextBlock Grid.Column="5" Text="ID" Style="{StaticResource MaterialSubtitle}" FontWeight="SemiBold"/>
-                        <TextBlock Grid.Column="6" Text="Аватарка" Style="{StaticResource MaterialSubtitle}" FontWeight="SemiBold"/>
-                    </Grid>
-                </Border>
+                        <GridViewColumn Width="200" Header="EMAIL">
+                            <GridViewColumn.CellTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding Email}" 
+                                               Margin="5,0"
+                                               VerticalAlignment="Center"
+                                               TextTrimming="CharacterEllipsis"/>
+                                </DataTemplate>
+                            </GridViewColumn.CellTemplate>
+                        </GridViewColumn>
 
-                <ListView Grid.Row="1" 
-                          ItemsSource="{Binding FUsers}"
-                          MouseDoubleClick="Edit"
-                          SelectedItem="{Binding selectedUser}"
-                          Style="{StaticResource MaterialListView}"
-                          ItemContainerStyle="{StaticResource MaterialListViewItem}">
+                        <GridViewColumn Width="100" Header="ДАТА">
+                            <GridViewColumn.CellTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding CreatedAt, StringFormat='dd.MM.yyyy'}" 
+                                               Margin="5,0"
+                                               VerticalAlignment="Center"/>
+                                </DataTemplate>
+                            </GridViewColumn.CellTemplate>
+                        </GridViewColumn>
 
-                    <ListView.ItemTemplate>
-                        <DataTemplate>
-                            <Grid>
-                                <Grid.ColumnDefinitions>
-                                    <ColumnDefinition Width="2*"/>
-                                    <ColumnDefinition Width="2*"/>
-                                    <ColumnDefinition Width="3*"/>
-                                    <ColumnDefinition Width="2*"/>
-                                    <ColumnDefinition Width="2*"/>
-                                    <ColumnDefinition Width="2*"/>
-                                    <ColumnDefinition Width="1*"/>
-                                </Grid.ColumnDefinitions>
+                        <GridViewColumn Width="120" Header="РОЛЬ">
+                            <GridViewColumn.CellTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding Role.Title}" 
+                                               Margin="5,0"
+                                               VerticalAlignment="Center"
+                                               TextTrimming="CharacterEllipsis"/>
+                                </DataTemplate>
+                            </GridViewColumn.CellTemplate>
+                        </GridViewColumn>
 
-                                <TextBlock Grid.Column="0" Text="{Binding Login}" Style="{StaticResource MaterialBody}" FontWeight="Medium"/>
-                                <TextBlock Grid.Column="1" Text="{Binding Name}" Style="{StaticResource MaterialBody}"/>
-                                <TextBlock Grid.Column="2" Text="{Binding Email}" Style="{StaticResource MaterialBody}"/>
-                                <TextBlock Grid.Column="3" Text="{Binding CreatedAt, StringFormat='dd.MM.yyyy'}" Style="{StaticResource MaterialBody}"/>
-                                <TextBlock Grid.Column="4" Text="{Binding Role.Title}" Style="{StaticResource MaterialBody}"/>
-                                <TextBlock Grid.Column="5" Text="{Binding Id}" Style="{StaticResource MaterialBody}" Foreground="{StaticResource SecondaryTextBrush}"/>
-                                <Image Grid.Column="6" Width="25" Height="25" Source="{Binding Profile.AvatarUrl, Converter={StaticResource STIConverter}}"/>
-                            </Grid>
-                        </DataTemplate>
-                    </ListView.ItemTemplate>
-                </ListView>
-            </Grid>
+                        <GridViewColumn Width="80" Header="ID">
+                            <GridViewColumn.CellTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding Id}" 
+                                               Margin="5,0"
+                                               VerticalAlignment="Center"
+                                               Foreground="#666666"
+                                               HorizontalAlignment="Center"/>
+                                </DataTemplate>
+                            </GridViewColumn.CellTemplate>
+                        </GridViewColumn>
+
+                        <GridViewColumn Width="80" Header="АВАТАР">
+                            <GridViewColumn.CellTemplate>
+                                <DataTemplate>
+                                    <Border VerticalAlignment="Center" HorizontalAlignment="Center">
+                                        <Image Width="24" 
+                                               Height="24"
+                                               Source="{Binding Profile.AvatarUrl, Converter={StaticResource STIConverter}}"/>
+                                    </Border>
+                                </DataTemplate>
+                            </GridViewColumn.CellTemplate>
+                        </GridViewColumn>
+                    </GridView>
+                </ListView.View>
+
+                <ListView.ItemContainerStyle>
+                    <Style TargetType="ListViewItem">
+                        <Setter Property="BorderBrush" Value="#EEEEEE"/>
+                        <Setter Property="BorderThickness" Value="0,0,0,1"/>
+                        <Setter Property="Padding" Value="0"/>
+                        <Setter Property="Height" Value="35"/>
+                        <Style.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter Property="Background" Value="#F5F5F5"/>
+                            </Trigger>
+                            <Trigger Property="IsSelected" Value="True">
+                                <Setter Property="Background" Value="#E3F2FD"/>
+                            </Trigger>
+                        </Style.Triggers>
+                    </Style>
+                </ListView.ItemContainerStyle>
+            </ListView>
         </Border>
     </Grid>
 </Page>

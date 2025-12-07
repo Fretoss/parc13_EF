@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EFCoreProject_TRPO")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d526a342619fa9998bf4d66e1c95171c8c2b2240")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a1b840d3fc830540ad2384819272db8d726eb280")]
 [assembly: System.Reflection.AssemblyProductAttribute("EFCoreProject_TRPO")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EFCoreProject_TRPO")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
